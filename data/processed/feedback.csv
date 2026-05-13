@@ -1,0 +1,27 @@
+timestamp,learner_id,course_id,course_title,feedback_type,session_id
+2025-12-31T21:31:31.133618,anonymous,2591,Cybersecurity for Intermediate #2591,like,1fdb870b-8446-464f-93f3-ed933c6475df
+2025-12-31T21:31:54.338816,anonymous,2478,Cybersecurity for Intermediate #2478,like,1fdb870b-8446-464f-93f3-ed933c6475df
+2026-01-07T23:55:40.179000,anonymous,4738,Finance for Intermediate #4738,like,11d9fc86-7562-4429-9feb-e05d3f371fd6
+2026-01-07T23:57:26.306933,anonymous,29,The Complete Financial Analyst Training & Investing Course,not_interested,11d9fc86-7562-4429-9feb-e05d3f371fd6
+2026-01-07T23:57:27.870599,anonymous,29,The Complete Financial Analyst Training & Investing Course,like,11d9fc86-7562-4429-9feb-e05d3f371fd6
+2026-01-12T22:51:07.072427,anonymous,1406,Machine Learning for Beginner #1406,like,da639ad1-1167-4788-8c94-fcfe4f5c68bd
+2026-01-12T22:51:08.632641,anonymous,1814,Machine Learning for Beginner #1814,like,da639ad1-1167-4788-8c94-fcfe4f5c68bd
+2026-01-12T22:51:12.182335,anonymous,9239,Machine Learning for Beginner #9239,like,da639ad1-1167-4788-8c94-fcfe4f5c68bd
+2026-01-14T16:05:06.235741,7,2591,Cybersecurity for Intermediate #2591,like,2c300afd-0576-4a2e-b16d-bc709dd1e38d
+2026-01-14T16:05:10.794302,7,3133,Cybersecurity for Intermediate #3133,like,2c300afd-0576-4a2e-b16d-bc709dd1e38d
+2026-01-14T16:05:30.555677,7,2312,Cybersecurity for Intermediate #2312,like,2c300afd-0576-4a2e-b16d-bc709dd1e38d
+2026-01-14T16:05:38.406105,7,9804,Personal Development for Intermediate #9804,like,2c300afd-0576-4a2e-b16d-bc709dd1e38d
+2026-01-14T16:05:40.302350,7,1814,Machine Learning for Beginner #1814,not_interested,2c300afd-0576-4a2e-b16d-bc709dd1e38d
+2026-01-14T16:05:48.587538,7,1947,Design for Intermediate #1947,not_interested,2c300afd-0576-4a2e-b16d-bc709dd1e38d
+2026-01-14T16:30:49.716835,anonymous,420,Business for Beginner #420,like,b228a539-1ae5-4e62-8609-4ab7ba6b6e97
+2026-01-14T16:30:52.639731,anonymous,9297,Business for Beginner #9297,like,b228a539-1ae5-4e62-8609-4ab7ba6b6e97
+2026-01-14T16:30:55.271862,anonymous,1814,Machine Learning for Beginner #1814,not_interested,b228a539-1ae5-4e62-8609-4ab7ba6b6e97
+2026-01-25T11:31:37.754621,anonymous,4105,Mobile Development for Beginner #4105,like,01adf2d0-2c5e-49f4-a46f-2e08f049f9b2
+2026-01-31T20:43:54.239698,anonymous,1406,Machine Learning for Beginner #1406,like,8d9d84db-dbb6-461c-95e5-64841bc5b289
+2026-02-01T10:50:35.810368,user_70b28a52,7352,Mobile Development for Advanced #7352,like,b21498cd-c445-4f47-bab1-a6a82b8416e0
+2026-02-01T10:50:39.777743,user_70b28a52,9320,Mobile Development for Advanced #9320,not_interested,b21498cd-c445-4f47-bab1-a6a82b8416e0
+2026-02-21T18:25:33.362033,user_11f43f76,5354,Data Science for Intermediate #5354,like,8c087bd0-c8cb-481b-a7bd-fb6c3cbbfd16
+2026-04-01T22:30:27.239678,user_15f3b61a,1814,Machine Learning for Beginner #1814,like,5482006a-f73d-412f-84f5-92fc42845bf1
+2026-04-01T22:30:37.300237,user_15f3b61a,1406,Machine Learning for Beginner #1406,like,5482006a-f73d-412f-84f5-92fc42845bf1
+2026-04-01T22:30:40.541240,user_15f3b61a,9239,Machine Learning for Beginner #9239,like,5482006a-f73d-412f-84f5-92fc42845bf1
+2026-04-02T19:58:03.142828,None,16801,Serverless: Complete Guide,like,unknown
